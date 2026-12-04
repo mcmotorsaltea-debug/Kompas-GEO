@@ -16,7 +16,7 @@ jobs:
 
       - name: Unpack project
         run: |
-          unzip -o Kompas_GEO_Android.zip
+          unzip -o Kompas_GEO_Android_POPRAWIONY_FINAL.zip
           cp -R Kompas_GEO_Android/. .
 
       - name: Set up Java
